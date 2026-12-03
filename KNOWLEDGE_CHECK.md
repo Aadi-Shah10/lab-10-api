@@ -14,4 +14,6 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+book-analyzer-dev   
+
+The Lab 07 function is triggered by S3, not API requests, which is what triggers book-analyzer-dev. In addition, Chalice puts all of the @app.route functions into one Lambda, which then picks the right function by path. 
